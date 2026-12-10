@@ -163,4 +163,4 @@ Pushing to `main` deploys to production on Vercel. On Vercel the SQLite file liv
 
 ## License
 
-Copyright (c) 2026 Wonjoon Choi and Team Trippin (Gayeon Kim, Nayun Kim, Hanhee Park, Wonjoon Choi). All rights reserved. See [LICENSE](LICENSE).
+Copyright (c) 2026 Jace-choi and Team Trippin (Gayeon Kim, Nayun Kim, Hanhee Park, Wonjoon Choi). All rights reserved. See [LICENSE](LICENSE).
