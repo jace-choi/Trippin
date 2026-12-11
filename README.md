@@ -23,6 +23,11 @@
   <img src="https://img.shields.io/badge/Flask-3-000000?logo=flask&logoColor=white">
   <img src="https://img.shields.io/badge/Deploy-Vercel-000000?logo=vercel&logoColor=white">
   <img src="https://img.shields.io/badge/Pilot-Jung--gu%2C%20Daejeon-1E5BD8">
+  <img src="https://img.shields.io/badge/2026--2%20Learning%20Fair-Best%20Award-D4A017">
+</p>
+
+<p align="center">
+  🏆 <b>Best Award (우수상)</b> at the 2026 Learning Fair, SungKyunKwan University (Team 13, Problem Solving and Computing)
 </p>
 
 ---

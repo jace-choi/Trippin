@@ -23,6 +23,11 @@
   <img src="https://img.shields.io/badge/Flask-3-000000?logo=flask&logoColor=white">
   <img src="https://img.shields.io/badge/Deploy-Vercel-000000?logo=vercel&logoColor=white">
   <img src="https://img.shields.io/badge/시범구역-대전%20중구-1E5BD8">
+  <img src="https://img.shields.io/badge/2026--2%20러닝페어-우수상-D4A017">
+</p>
+
+<p align="center">
+  🏆 <b>2026 러닝페어 우수상</b> · 성균관대학교 문제해결과컴퓨팅 13팀
 </p>
 
 ---
