@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/Flask-3-000000?logo=flask&logoColor=white">
   <img src="https://img.shields.io/badge/Deploy-Vercel-000000?logo=vercel&logoColor=white">
   <img src="https://img.shields.io/badge/시범구역-대전%20중구-1E5BD8">
-  <img src="https://img.shields.io/badge/2026--2%20러닝페어-우수상-D4A017">
+  <img src="https://img.shields.io/badge/2026--2%20러닝페어-우수상-D4A017?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xOSA1aC0yVjNIN3YySDVjLTEuMSAwLTIgLjktMiAydjFjMCAyLjU1IDEuOTIgNC42MyA0LjM5IDQuOTRBNS4wMSA1LjAxIDAgMCAwIDExIDE1LjlWMTlIN3YyaDEwdi0yaC00di0zLjFhNS4wMSA1LjAxIDAgMCAwIDMuNjEtMi45NkMxOS4wOCAxMi42MyAyMSAxMC41NSAyMSA4VjdjMC0xLjEtLjktMi0yLTJ6TTUgOFY3aDJ2My44MkM1Ljg0IDEwLjQgNSA5LjMgNSA4em0xNCAwYzAgMS4zLS44NCAyLjQtMiAyLjgyVjdoMnYxeiIvPjwvc3ZnPg%3D%3D">
 </p>
 
 <p align="center">
