@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  🏆 <b>Best Award (우수상)</b> at the 2026 Learning Fair, SungKyunKwan University (Team 13, Problem Solving and Computing)
+  🏆 <b>Best Award </b> at the 2026 Learning Fair, SungKyunKwan University (Team 13, Problem Solving and Computing)
 </p>
 
 ---
